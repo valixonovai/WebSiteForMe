@@ -1,0 +1,48 @@
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+linkUnderline = false
+font = "Inter, sans-serif"
+headingFont = "Manrope, sans-serif"
+headingFontSizes = ["2.45rem", "1.95rem", "1.2rem"]
+headingFontWeights = [800, 800, 750]
+paddingTop = "0px"
+paddingBottom = "2rem"
+baseRadius = "0.7rem"
+
+[theme.light]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f8fc"
+textColor = "#101115"
+grayTextColor = "#4c525e"
+primaryColor = "#2554ff"
+linkColor = "#2554ff"
+borderColor = "#e2e5eb"
+
+[theme.dark]
+backgroundColor = "#101114"
+secondaryBackgroundColor = "#171920"
+textColor = "#f5f7fc"
+grayTextColor = "#bdc2cd"
+primaryColor = "#87a6ff"
+linkColor = "#87a6ff"
+borderColor = "#2b2e37"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter.woff2"
+weight = "100 900"
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/manrope.woff2"
+weight = "200 800"
